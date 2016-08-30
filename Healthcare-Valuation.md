@@ -1,0 +1,1 @@
+Sigma Valuation Consulting provides [Healthcare Valuation](http://www.sigmavaluation.com/healthcare-valuation-advisory/) services to the healthcare and life sciences communities. Healthcare Valuation presents specific attributes of each of these enterprises, assets, and services. 
